@@ -2,14 +2,14 @@
 
 Scrape Fiverr with a JSON API. This repo has working Python examples for DataGuru's Fiverr scraper APIs: Fiverr Gig Details and Fiverr Gig Search.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0012 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0022 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## Fiverr APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
 | [Fiverr Gig Details](#fiverr-gig-details) | Get a Fiverr gig from its URL, including description, packages with prices and delivery times, gallery, FAQ, tags, rating breakdown, recent reviews and the seller's profile. | $0.0022 | [https://dataguru.cc/apis/fiverr-gig-details/](https://dataguru.cc/apis/fiverr-gig-details/) |
-| [Fiverr Gig Search](#fiverr-gig-search) | Search Fiverr gigs by keyword and get matching services with titles, starting prices, delivery times, ratings, review counts, images, attributes and seller details. | $0.0012 | [https://dataguru.cc/apis/fiverr-gig-search/](https://dataguru.cc/apis/fiverr-gig-search/) |
+| [Fiverr Gig Search](#fiverr-gig-search) | Search Fiverr gigs by keyword and get matching services with titles, starting prices, delivery times, ratings, review counts, images, attributes and seller details. | $0.0094 | [https://dataguru.cc/apis/fiverr-gig-search/](https://dataguru.cc/apis/fiverr-gig-search/) |
 
 ## Quick start
 
@@ -302,7 +302,7 @@ Values are type placeholders from the API's published schema, not real data.
 Search Fiverr gigs by keyword and get matching services with titles, starting prices, delivery times, ratings, review counts, images, attributes and seller details.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/fiverr/gigs/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0094 per request ($9.40 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/fiverr-gig-search/
 - Documentation: https://dataguru.cc/documentation/fiverr-gig-search/

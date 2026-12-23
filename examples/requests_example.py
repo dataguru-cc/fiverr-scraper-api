@@ -2,7 +2,7 @@
 
 Runs DataGuru's Fiverr APIs and prints the JSON they return:
   - Fiverr Gig Details: $0.0022 per successful request ($2.20 per 1,000)
-  - Fiverr Gig Search: $0.0012 per successful request ($1.20 per 1,000)
+  - Fiverr Gig Search: $0.0094 per request ($9.40 per 1,000)
 
 Setup:
     pip install -r requirements.txt

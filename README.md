@@ -45,7 +45,7 @@ Get a Fiverr gig from its URL, including description, packages with prices and d
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/fiverr/gigs/details`
 - Price: $0.0011 per successful request ($1.10 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/fiverr-gig-details/
 - Documentation: https://dataguru.cc/documentation/fiverr-gig-details/
 
@@ -303,7 +303,7 @@ Search Fiverr gigs by keyword and get matching services with titles, starting pr
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/fiverr/gigs/search`
 - Price: $0.0013 per successful request ($1.30 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/fiverr-gig-search/
 - Documentation: https://dataguru.cc/documentation/fiverr-gig-search/
 
